@@ -1,4 +1,4 @@
-<img width="2880" height="1824" alt="image" src="https://github.com/user-attachments/assets/1185b91c-2fa7-4213-83c0-d30191a009d3" /># LLM_EEC
+# LLM_EEC
 📊 Data Science–Focused LLM Assistant
 📌 Overview
 
